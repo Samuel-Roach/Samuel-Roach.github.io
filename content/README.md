@@ -23,6 +23,22 @@ The intro paragraph, shown under the tagline. Markdown is fine here.
 
 `tagline` can be one line or several — each item renders on its own line.
 
+## contact.md
+
+Drives the /contact page.
+
+```md
+---
+heading: Let's talk.
+email: hello@samuel-roach.com
+links:
+  - label: GitHub
+    url: https://github.com/you
+---
+Optional intro paragraph shown above the email. Leave the body empty to
+skip it.
+```
+
 ## career/*.md
 
 ```md

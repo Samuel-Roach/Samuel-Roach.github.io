@@ -1,0 +1,32 @@
+:root {
+  --bg: #f4f1e9;
+  --ink: #1e1b16;
+  --surface: #ebe7dc;
+  --line: rgba(30, 27, 22, 0.15);
+  --muted: #7d7566;
+  --accent: #7a3b42;
+
+  --font-display: "Iowan Old Style", "Palatino Linotype", Georgia, serif;
+  --font-body: "Iowan Old Style", "Palatino Linotype", Georgia, serif;
+  --font-label: "SF Mono", "Menlo", monospace;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #19160f;
+    --ink: #f1ece1;
+    --surface: #241f17;
+    --line: rgba(241, 236, 225, 0.15);
+    --muted: #a79c86;
+    --accent: #d98c94;
+  }
+}
+
+:root[data-theme="dark"] {
+  --bg: #19160f;
+  --ink: #f1ece1;
+  --surface: #241f17;
+  --line: rgba(241, 236, 225, 0.15);
+  --muted: #a79c86;
+  --accent: #d98c94;
+}

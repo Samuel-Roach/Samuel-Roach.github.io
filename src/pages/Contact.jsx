@@ -1,16 +1,27 @@
+import ReactMarkdown from 'react-markdown';
+import { contact } from '../content';
+
 export default function Contact() {
   return (
     <section className="block contact">
-      <h1>Let's talk.</h1>
-      <a className="email" href="mailto:hello@samuel-roach.com">
-        hello@samuel-roach.com
+      <h1>{contact.heading}</h1>
+      {contact.body?.trim() && (
+        <div className="md">
+          <ReactMarkdown>{contact.body}</ReactMarkdown>
+        </div>
+      )}
+      <a className="email" href={`mailto:${contact.email}`}>
+        {contact.email}
       </a>
-      <div className="links">
-        <a href="https://github.com/Samuel-Roach" target="_blank" rel="noreferrer">
-          GitHub
-        </a>
-        {/* Add LinkedIn (or anything else) here: <a href="...">LinkedIn</a> */}
-      </div>
+      {contact.links?.length > 0 && (
+        <div className="links">
+          {contact.links.map((link) => (
+            <a key={link.url} href={link.url} target="_blank" rel="noreferrer">
+              {link.label}
+            </a>
+          ))}
+        </div>
+      )}
     </section>
   );
 }

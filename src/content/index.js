@@ -1,10 +1,12 @@
 import homeModule from '../../content/home.md';
+import contactModule from '../../content/contact.md';
 
 const careerModules = import.meta.glob('/content/career/*.md', { eager: true });
 const projectModules = import.meta.glob('/content/projects/*.md', { eager: true });
 const reviewModules = import.meta.glob('/content/reviews/*.md', { eager: true });
 
 export const home = homeModule;
+export const contact = contactModule;
 
 function toArray(modules) {
   return Object.values(modules).map((m) => m.default);

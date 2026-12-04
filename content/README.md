@@ -1,8 +1,27 @@
 # Content
 
-Everything in `career/`, `projects/`, and `reviews/` is a markdown file with
-frontmatter. Add a file, run `npm run build` (or just `npm run dev`), and it
-shows up on the site — no code changes needed.
+Everything in `career/`, `projects/`, `reviews/`, and `home.md` is a markdown
+file with frontmatter. Edit it, run `npm run build` (or just `npm run dev`),
+and it shows up on the site — no code changes needed.
+
+## home.md
+
+Drives the Home page hero: the big tagline, the intro paragraph, and the
+Based/Role/Focus panel.
+
+```md
+---
+tagline:
+  - "Software engineer."
+  - "Builder of small, precise things."
+based: United Kingdom
+role: Platform Engineer, Appear
+focus: Python · C++ · SQL
+---
+The intro paragraph, shown under the tagline. Markdown is fine here.
+```
+
+`tagline` can be one line or several — each item renders on its own line.
 
 ## career/*.md
 

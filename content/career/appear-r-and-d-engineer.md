@@ -2,8 +2,8 @@
 role: R&D Engineer
 org: Appear
 start: "2024-10"
-end: present
-summary: Maintaining legacy C++ software at Appear while leading a company-wide migration to new task-management and knowledge-base tooling.
+end: "2026-06"
+summary: Maintained legacy C++ software at Appear while leading a company-wide migration to new task-management and knowledge-base tooling.
 ---
 Here I split my time between the legacy XC platform and a company-wide initiative I led to migrate us onto a new task-management and knowledge-base system.
 

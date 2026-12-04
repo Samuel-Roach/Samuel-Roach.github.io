@@ -17,7 +17,7 @@ export default function Home() {
             Builder of small, precise things.
           </h2>
           <p>
-            I write code professionally at Sophos, and spend the rest of my
+            I write code professionally at Appear, and spend the rest of my
             time on open-source tools, Formula&nbsp;1 data, and the
             occasional compiler that has no business existing.
           </p>
@@ -29,7 +29,7 @@ export default function Home() {
           </div>
           <div>
             <div className="k">Role</div>
-            <div className="v">Software Engineer, Sophos</div>
+            <div className="v">Platform Engineer, Appear</div>
           </div>
           <div>
             <div className="k">Focus</div>

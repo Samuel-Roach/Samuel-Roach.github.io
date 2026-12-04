@@ -2,7 +2,7 @@
 role: Software Engineer
 org: Sophos
 start: "2022-09"
-end: "2024-10"
+end: "2024-09"
 summary: Full-time engineering on Sophos' detection pipeline since September 2022.
 ---
 Working across the detection pipeline, day to day mostly in C++, Python, and SQL — with a hand in the architectural decisions behind our C++ codebase and the data lakes underneath it. Quality and ownership were always the focus, which turned into a couple of promotions along the way.

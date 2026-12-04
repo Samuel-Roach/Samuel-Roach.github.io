@@ -1,7 +1,7 @@
 ---
 role: Platform Engineer
 org: Appear AS
-start: "2024-07"
+start: "2026-07"
 end: present
 summary: Building and maintaining critical tooling and infrastructure for cross-company collaboration and improvement. 
 ---

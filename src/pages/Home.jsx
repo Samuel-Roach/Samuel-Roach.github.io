@@ -1,10 +1,12 @@
 import { Link } from 'react-router-dom';
-import { career, projects, reviews } from '../content';
+import ReactMarkdown from 'react-markdown';
+import { career, home, projects, reviews } from '../content';
 import Stars from '../components/Stars';
 import { formatRange } from '../utils/date';
 
 export default function Home() {
   const latestReviews = reviews.slice(0, 3);
+  const tagline = Array.isArray(home.tagline) ? home.tagline : [home.tagline];
 
   return (
     <>
@@ -12,28 +14,29 @@ export default function Home() {
         <div>
           <span className="idx">Introduction</span>
           <h2>
-            Software engineer.
-            <br />
-            Builder of small, precise things.
+            {tagline.map((line, i) => (
+              <span key={i}>
+                {line}
+                {i < tagline.length - 1 && <br />}
+              </span>
+            ))}
           </h2>
-          <p>
-            I write code professionally at Sophos, and spend the rest of my
-            time on open-source tools, Formula&nbsp;1 data, and the
-            occasional compiler that has no business existing.
-          </p>
+          <div className="md">
+            <ReactMarkdown>{home.body}</ReactMarkdown>
+          </div>
         </div>
         <div className="meta">
           <div>
             <div className="k">Based</div>
-            <div className="v">United Kingdom</div>
+            <div className="v">{home.based}</div>
           </div>
           <div>
             <div className="k">Role</div>
-            <div className="v">Software Engineer, Sophos</div>
+            <div className="v">{home.role}</div>
           </div>
           <div>
             <div className="k">Focus</div>
-            <div className="v">Python · C++ · SQL</div>
+            <div className="v">{home.focus}</div>
           </div>
         </div>
       </section>
